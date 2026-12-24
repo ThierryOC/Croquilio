@@ -1,0 +1,39 @@
+﻿CROQUÍLIO - COMPONENTES DE TERCEIROS
+
+O Croquílio é de uso livre e código fechado. Os componentes abaixo são de terceiros e continuam
+regidos pelas próprias licenças. Os textos estão na pasta "licencas" instalada com o programa.
+
+1. Qt 6.12.1 e Qt for Python (PySide6-Essentials e Shiboken6 6.12.1)
+   Copyright (C) The Qt Company Ltd. e colaboradores.
+   Licença: GNU Lesser General Public License versão 3 (LGPL-3.0-only).
+   Textos: licencas/LGPL-3.0.txt e licencas/GPL-3.0.txt.
+   As bibliotecas são usadas sem modificação, em arquivos separados (.dll e .pyd) na pasta de
+   instalação, e podem ser substituídas por versões compatíveis modificadas pelo usuário.
+   Código-fonte correspondente:
+     https://download.qt.io/official_releases/qt/6.12/6.12.1/
+     https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+   O Qt inclui componentes de terceiros, entre eles zlib, libpng, libjpeg, libtiff, libwebp,
+   FreeType, HarfBuzz e PCRE2. Os avisos de licença dos principais estão em
+   licencas/BIBLIOTECAS.txt; a relação completa, em
+   https://doc.qt.io/qt-6/licenses-used-in-qt.html
+   Este software se baseia em parte no trabalho do Independent JPEG Group.
+   Partes deste software são Copyright (C) The FreeType Project (https://freetype.org).
+
+2. Python 3.11
+   Copyright (C) Python Software Foundation.
+   Licença: PSF License Agreement. Texto, com as licenças das bibliotecas que o acompanham, em
+   licencas/PYTHON.txt. A do Expat, também incluído, está em licencas/BIBLIOTECAS.txt.
+
+3. Desenhos de placas (Wikimedia Commons)
+   Autor, licença e página de cada arquivo: menu Ajuda, "Créditos das placas", e o arquivo
+   creditos.json instalado junto dos desenhos.
+   Parte dos desenhos está sob licenças Creative Commons Atribuição-CompartilhaIgual (CC BY-SA).
+   As versões adaptadas pelo programa (cor laranja das placas de obras e retirada do número de
+   exemplo) ficam sob a mesma licença do desenho original. A licença do Croquílio não impõe
+   restrição alguma a esses desenhos.
+
+4. Microsoft Visual C++ Runtime
+   Copyright (C) Microsoft Corporation. Arquivos redistribuíveis que acompanham o Qt e o Python.
+
+5. Ferramentas usadas para montar o programa
+   PyInstaller (GPL com exceção que permite programas fechados) e Inno Setup (Inno Setup License).

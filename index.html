@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Croquílio - croqui de acidente de trânsito</title>
+<meta name="description" content="Programa para Windows que monta o croqui de um acidente de trânsito sobre uma foto. Uso livre, código fechado, sem internet.">
+<link rel="icon" type="image/png" href="imagens/favicon.png">
+<style>
+  :root { --fundo:#0f1828; --painel:#18243a; --linha:#2b3c5a; --texto:#e8eef7; --fraco:#a9b9d1;
+          --azul:#3fb2e8; --laranja:#f79a20; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto);
+         font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .caixa { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+  header { text-align:center; padding:56px 0 34px; border-bottom:1px solid var(--linha);
+           background:linear-gradient(#1f2e48, var(--fundo)); }
+  header img { width:min(560px, 92%); height:auto; }
+  header p { font-size:1.2rem; color:var(--fraco); max-width:640px; margin:18px auto 26px; }
+  .baixar { display:inline-block; background:var(--laranja); color:#16110a; font-weight:700;
+            text-decoration:none; padding:13px 30px; border-radius:10px; }
+  .baixar:hover, .baixar:focus-visible { filter:brightness(1.1); }
+  .nota { font-size:.9rem; color:var(--fraco); margin-top:12px; }
+  h2 { margin:46px 0 14px; font-size:1.5rem; border-left:4px solid var(--azul); padding-left:12px; }
+  figure { margin:36px 0 0; }
+  figure img { width:100%; height:auto; border-radius:12px; border:1px solid var(--linha); }
+  figcaption { font-size:.9rem; color:var(--fraco); margin-top:8px; text-align:center; }
+  .cartoes { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); }
+  .cartao { background:var(--painel); border:1px solid var(--linha); border-radius:12px;
+            padding:16px 18px; }
+  .cartao h3 { margin:0 0 4px; font-size:1.05rem; color:var(--azul); }
+  .cartao p { margin:0; color:var(--fraco); font-size:.97rem; }
+  code { background:var(--painel); border:1px solid var(--linha); border-radius:6px;
+         padding:2px 7px; font-size:.92em; overflow-wrap:anywhere; }
+  a { color:var(--azul); }
+  footer { margin-top:56px; border-top:1px solid var(--linha); padding:28px 0 44px;
+           text-align:center; color:var(--fraco); }
+  footer strong { color:var(--texto); display:block; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="caixa">
+    <img src="imagens/logo_fundo_escuro.png" alt="Croquílio - croqui de acidente de trânsito">
+    <p>Monte o croqui sobre a foto do local: arraste veículos, pessoas e sinalização para a imagem.
+       Uso livre, código fechado, sem internet.</p>
+    <a class="baixar" href="#instalar">Baixar a versão 1.0</a>
+    <div class="nota">Windows 10 ou 11, 64 bits</div>
+  </div>
+</header>
+
+<main class="caixa">
+  <figure>
+    <img src="imagens/tela.png" alt="Tela do Croquílio com um cruzamento de exemplo, veículos, placas e semáforo">
+    <figcaption>Cena inventada, só para mostrar o programa. Não é um caso real.
+      Desenho da placa R-19 (adaptado): Amateria1121, Wikimedia Commons,
+      <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>.</figcaption>
+  </figure>
+
+  <h2>O que faz</h2>
+  <div class="cartoes">
+    <div class="cartao"><h3>Sobre a sua foto</h3><p>Aérea, de drone ou do nível do solo. O arquivo original nunca é alterado.</p></div>
+    <div class="cartao"><h3>71 veículos</h3><p>De moto a carreta, com cavalos, carrocerias e carretinhas. Avarias por região, tombados e capotados.</p></div>
+    <div class="cartao"><h3>Marcas que se moldam</h3><p>Frenagem, derrapagem, arrastamento, manchas e poças: arraste os pontos para curvar.</p></div>
+    <div class="cartao"><h3>Fragmentos e peças</h3><p>Fragmentos avulsos ou em concentração, objetos e peças de veículos, com cor à escolha.</p></div>
+    <div class="cartao"><h3>269 itens de sinalização</h3><p>Placas, obras, sinalização de solo, semáforos e dispositivos, com busca por nome ou código.</p></div>
+    <div class="cartao"><h3>Local e sigiloso</h3><p>Funciona no seu computador, sem internet. As fotos do caso não saem dele.</p></div>
+    <div class="cartao"><h3>Caso guardado</h3><p>Arquivo <code>.croqui</code> com a foto e o código de conferência dela (SHA-256).</p></div>
+    <div class="cartao"><h3>Exportação</h3><p>Croqui em PNG, com os avisos e os créditos no rodapé.</p></div>
+  </div>
+
+  <h2>O que a versão 1.0 não faz</h2>
+  <ul>
+    <li><strong>Não tem escala nem medidas.</strong> O croqui sai marcado "SEM ESCALA".</li>
+    <li>Ainda não tem norte, numeração, legenda, quadro de identificação nem PDF.</li>
+    <li>Não gera laudo, não calcula velocidade ou dinâmica e não atribui culpa.</li>
+    <li>O desenho <strong>não distingue o constatado, o informado e o inferido</strong>: indique isso no seu laudo.</li>
+    <li>Códigos, nomes e desenhos de placas e da sinalização de solo devem ser conferidos no manual do CONTRAN.</li>
+    <li>Marcas, manchas e fragmentos são desenho do autor do croqui: estrias, gotas e cacos não representam número, posição nem medida.</li>
+    <li>As dimensões dos veículos são aproximadas e as avarias são um desenho ilustrativo.</li>
+  </ul>
+
+  <h2 id="instalar">Instalar</h2>
+  <ol>
+    <li>Baixe <code>Croquilio-1.0-instalador.exe</code> <a class="pagina-da-versao" href="#instalar">na página da versão</a> (no GitHub do projeto, em "Releases").</li>
+    <li>O instalador não tem assinatura digital, por isso o Windows pode mostrar o aviso "O Windows protegeu o computador". Antes de continuar, confira no PowerShell, na pasta do download:<br>
+        <code>Get-FileHash .\Croquilio-1.0-instalador.exe</code><br>
+        O resultado deve ser igual ao SHA-256 informado na página da versão. Se for, clique em "Mais informações" e em "Executar assim mesmo".</li>
+    <li>Leia e aceite a licença. Não é preciso senha de administrador.</li>
+  </ol>
+
+  <h2>Licença</h2>
+  <p>Uso livre (gratuito) e código fechado. O software é fornecido sem garantias, e o uso é por conta e risco de quem usa.
+     Leia o <a href="LICENCA.txt">contrato de licença</a> e os <a href="TERCEIROS.txt">componentes de terceiros</a>.</p>
+  <p>O Croquílio usa o Qt e o Qt for Python (PySide6), sob a licença
+     <a href="https://www.gnu.org/licenses/lgpl-3.0.html">GNU LGPL v3</a>. Código-fonte dessas bibliotecas:
+     <a href="https://download.qt.io/official_releases/qt/6.12/6.12.1/">Qt 6.12.1</a> e <a href="https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/">PySide6 6.12.1</a>.</p>
+</main>
+
+<footer>
+  <div class="caixa">
+    Criado por
+    <strong>Thierry de Oliveira Ciaramicolo</strong>
+    Perito Criminal
+    <div class="nota">Croquílio 1.0 · © 2026</div>
+  </div>
+</footer>
+
+<script>
+  // no GitHub Pages (usuario.github.io/repositorio), os botões levam à página da versão
+  var dono = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+  if (dono) {
+    var repositorio = location.pathname.split('/').filter(Boolean)[0] || location.hostname;
+    var versao = 'https://github.com/' + dono[1] + '/' + repositorio + '/releases/latest';
+    document.querySelectorAll('a.baixar, a.pagina-da-versao').forEach(function (a) { a.href = versao; });
+  }
+</script>
+</body>
+</html>

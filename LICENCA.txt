@@ -1,0 +1,66 @@
+﻿CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA)
+CROQUÍLIO - versão 1.0 (2026)
+Autor e titular: Thierry de Oliveira Ciaramicolo - Perito Criminal
+
+LEIA ESTE CONTRATO ANTES DE INSTALAR OU USAR O SOFTWARE.
+
+1. ACEITAÇÃO
+1.1. Este Contrato regula a relação entre o titular identificado acima ("Titular") e a pessoa física ou jurídica que instala, copia ou utiliza o programa Croquílio ("Software" e "Usuário").
+1.2. Ao instalar, copiar ou utilizar o Software, o Usuário declara que leu, compreendeu e aceita integralmente este Contrato. Caso não concorde, não deve instalar nem utilizar o Software.
+
+2. NATUREZA DO SOFTWARE E TITULARIDADE
+2.1. O Croquílio é um software de USO LIVRE (gratuito) e de CÓDIGO FECHADO (proprietário). O uso livre não implica cessão de direitos, licença de código aberto nem direito de acesso ao código-fonte.
+2.2. Os direitos autorais e demais direitos de propriedade intelectual sobre o Software, o seu nome, o seu ícone e o seu logotipo pertencem ao Titular, nos termos das Leis nº 9.609/1998 e nº 9.610/1998, ressalvados os componentes de terceiros da cláusula 5.
+2.3. O Software é iniciativa pessoal do Titular. Não constitui produto, ferramenta oficial, recomendação ou posicionamento de órgão, instituto ou entidade pública ou privada.
+
+3. CONCESSÃO DE LICENÇA
+3.1. O Titular concede ao Usuário licença gratuita, não exclusiva, intransferível e sem prazo determinado para instalar e utilizar o Software, em qualquer número de computadores, para fins pessoais, acadêmicos, profissionais ou institucionais.
+3.2. É permitido repassar o instalador original, completo e sem alteração, desde que gratuitamente e acompanhado deste Contrato.
+
+4. RESTRIÇÕES
+4.1. Salvo autorização escrita do Titular, é vedado: (a) vender, alugar, arrendar, sublicenciar ou explorar comercialmente o Software em si; (b) descompilar, desmontar, praticar engenharia reversa ou tentar obter o código-fonte; (c) modificar, adaptar, traduzir ou criar obra derivada; (d) remover ou ocultar avisos de autoria, de licença ou de crédito; (e) utilizar o nome, o ícone ou o logotipo em produto diverso; (f) empregar o Software para finalidade ilícita, inclusive para falsear fatos, adulterar prova ou induzir autoridade a erro.
+4.2. As restrições do item 4.1 não se aplicam na medida em que a lei imperativa as afaste, nem aos componentes de terceiros, que se regem exclusivamente por suas próprias licenças.
+
+5. COMPONENTES DE TERCEIROS
+5.1. O Software incorpora componentes de terceiros, entre eles o Qt e o Qt for Python (PySide6 e Shiboken6), sob a GNU Lesser General Public License versão 3 (LGPL v3); o interpretador Python, sob a Python Software Foundation License; e desenhos de placas do Wikimedia Commons, sob licenças Creative Commons ou em domínio público. A relação, os créditos e os textos aplicáveis acompanham o Software (menu Ajuda e arquivo TERCEIROS.txt).
+5.2. Nada neste Contrato limita direitos conferidos por essas licenças. Em especial, o Usuário pode modificar e substituir as bibliotecas licenciadas sob a LGPL v3 utilizadas pelo Software e praticar a engenharia reversa necessária para depurar tais modificações.
+
+5.3. Os arquivos do Microsoft Visual C++ Runtime e o código distribuível da Microsoft que acompanham o Software pertencem à Microsoft Corporation, destinam-se exclusivamente à execução do Software e, salvo no limite permitido em lei, não podem ser modificados, desmontados nem redistribuídos separadamente.
+
+6. FINALIDADE E LIMITES TÉCNICOS
+6.1. O Software é instrumento auxiliar de desenho, destinado à elaboração de croquis ilustrativos de acidentes de trânsito sobre imagens fornecidas pelo Usuário.
+6.2. Nesta versão, o croqui é produzido SEM ESCALA. O Software não realiza medições, não calcula velocidade ou dinâmica, não emite laudo, parecer ou conclusão pericial e não atribui causa ou culpa.
+6.3. Dimensões de veículos, representações de avarias, desenhos, códigos e nomes de placas, sinais e marcas viárias são aproximados ou simbólicos, podem conter erros, omissões ou estar desatualizados e devem ser conferidos pelo Usuário nas normas oficiais vigentes.
+6.4. O croqui gerado não substitui o exame do local, o levantamento métrico, os demais registros do fato nem o juízo técnico de profissional habilitado.
+
+7. RESPONSABILIDADES DO USUÁRIO
+7.1. Cabem exclusivamente ao Usuário: a escolha e a licitude das imagens utilizadas; o conteúdo inserido; a conferência da exatidão e da suficiência do resultado; as conclusões dele extraídas; o seu emprego em laudos, relatórios, processos judiciais ou administrativos; e a observância das normas legais, técnicas e institucionais aplicáveis à sua atividade.
+7.2. Cabe ao Usuário manter cópias de segurança dos seus casos, fotografias e demais arquivos.
+
+8. AUSÊNCIA DE GARANTIAS
+8.1. O Software é licenciado "NO ESTADO EM QUE SE ENCONTRA" ("as is") e "CONFORME DISPONÍVEL", com todos os eventuais vícios e falhas, sem garantia de qualquer espécie, expressa, implícita ou legal, inclusive de qualidade, comerciabilidade, adequação a finalidade específica, exatidão, segurança, compatibilidade, não violação de direitos de terceiros ou funcionamento ininterrupto e livre de erros.
+
+9. EXCLUSÃO E LIMITAÇÃO DE RESPONSABILIDADE
+9.1. Na máxima extensão permitida pela legislação aplicável, o Titular fica isento de responsabilidade civil, administrativa ou de qualquer outra natureza, contratual ou extracontratual, subjetiva ou objetiva, por quaisquer danos, perdas ou prejuízos, diretos ou indiretos, materiais, morais, incidentais, especiais, punitivos ou consequenciais, inclusive lucros cessantes, perda de uma chance, perda, corrupção ou divulgação de dados, interrupção de atividades, sanções, impugnação, invalidação ou desconsideração de documento ou prova e reclamações de terceiros.
+9.2. A exclusão do item 9.1 alcança todo e qualquer fato decorrente da instalação, do uso, do mau uso ou da impossibilidade de uso do Software, bem como dos documentos, imagens e informações com ele produzidos, ainda que o Titular tenha sido advertido da possibilidade do dano.
+9.3. A utilização do Software se dá por conta e risco exclusivos do Usuário.
+
+10. INDENIDADE
+10.1. O Usuário obriga-se a defender o Titular, a mantê-lo indene de reclamações e a ressarci-lo de condenações, multas, custas e honorários decorrentes do uso que fizer do Software ou do descumprimento deste Contrato.
+
+11. DADOS PESSOAIS E SIGILO
+11.1. O Software funciona no computador do Usuário e não transmite fotografias, casos ou dados ao Titular nem a terceiros.
+11.2. O Usuário é o único responsável pelo tratamento dos dados pessoais e sigilosos que inserir, inclusive quanto à Lei nº 13.709/2018 (LGPD), ao sigilo funcional e ao segredo de justiça, e pelo compartilhamento dos arquivos gerados, que podem conter a fotografia original e informações do caso.
+
+12. SUPORTE, ATUALIZAÇÕES E DESCONTINUIDADE
+12.1. O Titular não se obriga a prestar suporte, corrigir defeitos, publicar atualizações, manter compatibilidade entre versões ou manter o Software disponível, podendo alterá-lo ou descontinuá-lo a qualquer tempo.
+
+13. VIGÊNCIA E RESCISÃO
+13.1. A licença vigora enquanto o Usuário cumprir este Contrato e é rescindida automaticamente em caso de descumprimento, hipótese em que o Usuário deve desinstalar o Software e destruir as cópias que detiver.
+13.2. Permanecem em vigor, após a rescisão, as cláusulas 2, 4, 6 a 11 e 14.
+
+14. DISPOSIÇÕES GERAIS
+14.1. Este Contrato é regido pela legislação da República Federativa do Brasil.
+14.2. A nulidade ou ineficácia de alguma disposição não prejudica as demais, devendo a disposição atingida ser aplicada na extensão máxima admitida em lei.
+14.3. A tolerância quanto a descumprimento não importa renúncia ou novação.
+14.4. Fica eleito o foro do domicílio do Titular para dirimir controvérsias oriundas deste Contrato, ressalvadas as hipóteses de competência fixada em lei.
